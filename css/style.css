@@ -1,0 +1,6 @@
+body {
+    background-color: #f8f9fa;
+}
+.card-header {
+    border-radius: calc(0.25rem - 1px) calc(0.25rem - 1px) 0 0;
+}
